@@ -1,0 +1,709 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    width: 100%;
+    scroll-behavior: smooth;
+}
+
+body{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #a10202;
+    overflow-x: hidden;
+}
+
+header{
+    width: 100%;
+    min-height: 125px;
+
+    background: #0000ff;
+
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 50px;
+}
+
+.logo h1{
+    font-size: 30px;
+    font-family: "Bahnschrift Light", Arial, sans-serif;
+    color: white;
+}
+
+nav ul{
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+
+    gap: 25px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #ffd54f;
+}
+
+a{
+    color: white;
+}
+
+.banner{
+    width: 90%;
+    max-width: 1450px;
+
+    height: 450px;
+
+    margin: 30px auto;
+
+    overflow: hidden;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.3);
+}
+
+.slider{
+    display: flex;
+
+    width: 300%;
+    height: 100%;
+
+    animation: slide 12s infinite;
+}
+
+.slider img{
+    width: 33.3333%;
+    height: 100%;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+}
+
+@keyframes slide{
+
+    0%,25%{
+        transform: translateX(0%);
+    }
+
+    33%,58%{
+        transform: translateX(-33.3333%);
+    }
+
+    66%,91%{
+        transform: translateX(-66.6666%);
+    }
+
+    100%{
+        transform: translateX(0%);
+    }
+}
+
+.contenido{
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 40px auto;
+
+    font-family: Arial, sans-serif;
+}
+
+table{
+    width: 100%;
+
+    border-collapse: collapse;
+
+    background: white;
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.3);
+}
+
+td{
+    padding: 20px;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+
+    text-align: justify;
+
+    color: #111;
+}
+
+.productos{
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 50px auto;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 25px;
+}
+
+.conter{
+    width: 350px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 8px;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+
+    transition: transform .3s, box-shadow .3s;
+}
+
+.conter:hover{
+    transform: translateY(-8px);
+
+    box-shadow: 0 10px 25px rgba(0,0,0,.3);
+}
+
+.conter img{
+    width: 100%;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+
+    display: block;
+}
+
+.conter p{
+    margin-top: 10px;
+
+    color: black;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 16px;
+
+    line-height: 1.5;
+}
+
+.conter button{
+    margin-top: 15px;
+
+    width: 100%;
+
+    background: #0143a7;
+
+    color: white;
+
+    border: none;
+
+    padding: 10px;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: .3s;
+}
+
+
+/* BOTÓN AL PASAR EL RATÓN */
+
+.conter button:hover{
+    background: #012f75;
+}
+
+.pie{
+    width: 100%;
+
+    margin: 0 auto;
+
+    padding: 80px 40px;
+
+    background: rgba(85, 1, 1, 0.637);
+
+    backdrop-filter: blur(5px);
+
+    color: white;
+
+    text-align: center;
+}
+
+@media screen and (max-width: 480px){
+
+    body{
+        width: 100%;
+        overflow-x: hidden;
+    }
+
+    header{
+        width: 100%;
+
+        min-height: auto;
+
+        padding: 20px 12px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        align-items: center;
+
+        text-align: center;
+
+        gap: 15px;
+    }
+
+    .logo h1{
+        font-size: 24px;
+    }
+
+
+    /* ---------- MENÚ ---------- */
+
+    nav{
+        width: 100%;
+    }
+
+    nav ul{
+        width: 100%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        align-items: center;
+
+        gap: 10px;
+    }
+
+    nav ul li{
+        width: 100%;
+
+        text-align: center;
+    }
+
+    nav ul li a{
+        font-size: 16px;
+    }
+
+
+    /* ---------- BANNER ---------- */
+
+    .banner{
+        width: 94%;
+
+        height: 190px;
+
+        margin: 20px auto;
+
+        border-radius: 6px;
+    }
+
+    .slider{
+        width: 300%;
+
+        height: 100%;
+    }
+
+    .slider img{
+        width: 33.3333%;
+
+        height: 100%;
+
+        flex-shrink: 0;
+
+        object-fit: cover;
+    }
+
+
+    /* ---------- CONTENIDO ---------- */
+
+    .contenido{
+        width: 94%;
+
+        margin: 25px auto;
+    }
+
+    table{
+        width: 100%;
+    }
+
+    td{
+        padding: 15px;
+
+        font-size: 15px;
+
+        line-height: 1.6;
+
+        text-align: justify;
+    }
+
+
+    /* ---------- PRODUCTOS ---------- */
+
+    .productos{
+        width: 94%;
+
+        margin: 30px auto;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 20px;
+    }
+
+    .conter{
+        width: 100%;
+
+        max-width: 350px;
+
+        padding: 15px;
+
+        border-radius: 6px;
+    }
+
+    .conter img{
+        width: 100%;
+
+        height: auto;
+
+        min-height: 180px;
+
+        max-height: 250px;
+
+        object-fit: cover;
+    }
+
+    .conter p{
+        font-size: 15px;
+
+        line-height: 1.5;
+    }
+
+    .conter button{
+        width: 100%;
+
+        padding: 12px;
+
+        font-size: 16px;
+    }
+
+
+    /* ---------- PIE ---------- */
+
+    .pie{
+        width: 100%;
+
+        padding: 40px 15px;
+
+        text-align: center;
+    }
+}
+
+
+/* =========================================================
+   CELULARES GRANDES
+   481px - 600px
+========================================================= */
+
+@media screen and (min-width: 481px) and (max-width: 600px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+
+    /* ---------- ENCABEZADO ---------- */
+
+    header{
+        padding: 20px;
+
+        flex-direction: column;
+
+        text-align: center;
+
+        gap: 15px;
+    }
+
+    .logo h1{
+        font-size: 27px;
+    }
+
+
+    /* ---------- MENÚ ---------- */
+
+    nav ul{
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 10px;
+    }
+
+    nav ul li a{
+        font-size: 17px;
+    }
+
+
+    /* ---------- BANNER ---------- */
+
+    .banner{
+        width: 94%;
+
+        height: 240px;
+
+        margin: 25px auto;
+    }
+
+    .slider img{
+        width: 33.3333%;
+
+        flex-shrink: 0;
+
+        object-fit: cover;
+    }
+
+
+    /* ---------- CONTENIDO ---------- */
+
+    .contenido{
+        width: 94%;
+    }
+
+    td{
+        padding: 18px;
+
+        font-size: 16px;
+    }
+
+
+    /* ---------- PRODUCTOS ---------- */
+
+    .productos{
+        width: 94%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+    .conter{
+        width: 100%;
+
+        max-width: 400px;
+    }
+
+    .conter img{
+        width: 100%;
+
+        height: 250px;
+
+        object-fit: cover;
+    }
+
+
+    /* ---------- PIE ---------- */
+
+    .pie{
+        padding: 50px 25px;
+
+        text-align: center;
+    }
+}
+
+
+/* =========================================================
+   TABLETS
+   601px - 1024px
+========================================================= */
+
+@media screen and (min-width: 601px) and (max-width: 1024px){
+
+    /* ---------- ENCABEZADO ---------- */
+
+    header{
+        padding: 20px 30px;
+    }
+
+    .logo h1{
+        font-size: 28px;
+    }
+
+
+    /* ---------- MENÚ ---------- */
+
+    nav ul{
+        gap: 15px;
+    }
+
+    nav ul li a{
+        font-size: 16px;
+    }
+
+
+    /* ---------- BANNER ---------- */
+
+    .banner{
+        width: 94%;
+
+        height: 320px;
+    }
+
+    .slider img{
+        width: 33.3333%;
+
+        flex-shrink: 0;
+
+        object-fit: cover;
+    }
+
+
+    /* ---------- CONTENIDO ---------- */
+
+    .contenido{
+        width: 92%;
+    }
+
+    td{
+        font-size: 17px;
+
+        padding: 18px;
+    }
+
+
+    /* ---------- PRODUCTOS ---------- */
+
+    .productos{
+        width: 92%;
+
+        display: grid;
+
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 20px;
+    }
+
+    .conter{
+        width: 100%;
+
+        padding: 20px;
+    }
+
+    .conter img{
+        width: 100%;
+
+        height: 220px;
+
+        object-fit: cover;
+    }
+
+
+    /* ---------- PIE ---------- */
+
+    .pie{
+        padding: 70px 30px;
+    }
+}
+
+
+/* =========================================================
+   COMPUTADORAS
+   Más de 1024px
+========================================================= */
+
+@media screen and (min-width: 1025px){
+
+    header{
+        width: 100%;
+    }
+
+    .banner{
+        width: 90%;
+
+        max-width: 1450px;
+
+        height: 450px;
+    }
+
+    .productos{
+        width: 90%;
+
+        max-width: 1400px;
+
+        display: flex;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .conter{
+        width: 350px;
+    }
+}
+
+
+/* =========================================================
+   PANTALLAS MUY GRANDES
+   Más de 1600px
+========================================================= */
+
+@media screen and (min-width: 1600px){
+
+    .banner{
+        max-width: 1500px;
+
+        height: 500px;
+    }
+
+    .contenido{
+        max-width: 1500px;
+    }
+
+    .productos{
+        max-width: 1500px;
+    }
+
+    .conter{
+        width: 360px;
+    }
+}
